@@ -1,0 +1,117 @@
+:root {
+    /* Selector de raíz - Este se usa para definir variables */
+    --primary-color-900: #1d1d45;
+    --primary-color-400: #5d79b3;
+    --secondary-color-500: #F33052;
+    --neutral-white: #f5f5f5;
+    --title-font: 'Open Sans', sans-serif;
+    --body-font: 'Montserrat', Verdana;
+    --line-default-height: 1.5
+}
+
+html {
+    /* Selector de etiqueta global o universal - Para modificar tamaños */
+    font-size: 16px;
+    /* 16por defecto */
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: green;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav img:hover {
+    transform: scale(1.5);
+    box-shadow: 0 0 20px pink;
+    
+}
+
+.navbar-items {
+    list-style: none;
+    display: flex;
+    justify-content: space-around; 
+    position: relative;
+    gap: 2rem;
+}
+
+.navbar-item a {
+    text-decoration: none;
+    color: rgb(0, 0, 0); 
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar-item a:hover {
+    color: pink; /
+}
+
+.btn-hamburger {
+    font-size: 2rem;
+    background: none;
+    border: none;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+
+/* MAIN - GRID */
+.main-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* 3 columnas */
+    height: 80vh; /* ocupa gran parte de la pantalla */
+}
+
+.pantalla1 {
+    background: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pantalla2 {
+    background: linear-gradient(to bottom right, green, pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pantalla3 {
+    background: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-section img,
+.main-section video {
+    width: 90%;  
+    height: 90%;     
+    object-fit: cover; 
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.618);
+}
+
+.footer-section {
+    background:  pink; /* gris plomo */
+    color:  rgb(0, 0, 0);
+    padding: 1.5rem;
+    font-size: 0.9rem;
+}
